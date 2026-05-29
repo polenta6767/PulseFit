@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>PulseFit App</title>
+</head>
+<body>
+
+  <header>
+    <h1>PulseFit App</h1>
+    <p>Tu app de entrenamiento y bienestar</p>
+  </header>
+
+  <!-- FORMULARIO DE REGISTRO -->
+  <section>
+    <h2>Registro de Usuario</h2>
+
+    <!-- REEMPLAZAR EL ACTION CON TU LINK DE FORMSPARK -->
+    <form action="https://submit-form.com/e1UTDRG4u" method="POST">
+
+      <!-- Nombre -->
+      <div>
+        <label for="nombre">Nombre completo:</label>
+        <input
+          type="text"
+          id="nombre"
+          name="nombre"
+          placeholder="Juan Pérez"
+          required
+          minlength="3"
+          maxlength="50"
+          autocomplete="name"
+        />
+      </div>
+
+      <br>
+
+      <!-- Email -->
+      <div>
+        <label for="email">Correo electrónico:</label>
+        <input
+          type="email"
+          id="email"
+          name="email"
+          placeholder="correo@ejemplo.com"
+          required
+          autocomplete="email"
+        />
+      </div>
+
+      <br>
+
+      <!-- Contraseña -->
+      <div>
+        <label for="password">Contraseña:</label>
+        <input
+          type="password"
+          id="password"
+          name="password"
+          placeholder="Mínimo 8 caracteres"
+          required
+          minlength="8"
+          autocomplete="new-password"
+        />
+      </div>
+
+      <br>
+
+      <!-- Edad -->
+      <div>
+        <label for="edad">Edad:</label>
+        <input
+          type="number"
+          id="edad"
+          name="edad"
+          min="13"
+          max="100"
+          required
+          placeholder="18"
+        />
+      </div>
+
+      <br>
+
+      <!-- Fecha de nacimiento -->
+      <div>
+        <label for="fechaNacimiento">Fecha de nacimiento:</label>
+        <input
+          type="date"
+          id="fechaNacimiento"
+          name="fechaNacimiento"
+          required
+        />
+      </div>
+
+      <br>
+
+      <!-- Usuario -->
+      <div>
+        <label for="usuario">Nombre de usuario:</label>
+        <input
+          type="text"
+          id="usuario"
+          name="usuario"
+          placeholder="usuario123"
+          required
+          minlength="5"
+          maxlength="12"
+          pattern="[A-Za-z0-9]{5,12}"
+          title="Debe tener entre 5 y 12 caracteres alfanuméricos"
+          autocomplete="username"
+        />
+      </div>
+
+      <br>
+
+      <!-- País -->
+      <div>
+        <label for="pais">País:</label>
+        <select id="pais" name="pais" required>
+          <option value="">Selecciona un país</option>
+          <option value="Argentina">Argentina</option>
+          <option value="Chile">Chile</option>
+          <option value="Uruguay">Uruguay</option>
+          <option value="México">México</option>
+          <option value="España">España</option>
+        </select>
+      </div>
+
+      <br>
+
+      <!-- Ciudad -->
+      <div>
+        <label for="ciudad">Ciudad:</label>
+        <input
+          type="text"
+          id="ciudad"
+          name="ciudad"
+          list="ciudades"
+          placeholder="Escribe tu ciudad"
+          required
+          autocomplete="address-level2"
+        />
+
+        <datalist id="ciudades">
+          <option value="Buenos Aires">
+          <option value="Córdoba">
+          <option value="Rosario">
+          <option value="Montevideo">
+          <option value="Santiago">
+          <option value="Madrid">
+        </datalist>
+      </div>
+
+      <br>
+
+      <!-- Género -->
+      <fieldset>
+        <legend>Género</legend>
+
+        <input type="radio" id="masculino" name="genero" value="Masculino" required>
+        <label for="masculino">Masculino</label>
+
+        <input type="radio" id="femenino" name="genero" value="Femenino">
+        <label for="femenino">Femenino</label>
+
+        <input type="radio" id="otro" name="genero" value="Otro">
+        <label for="otro">Otro</label>
+      </fieldset>
+
+      <br>
+
+      <!-- Intereses -->
+      <fieldset>
+        <legend>Intereses</legend>
+
+        <input type="checkbox" id="fitness" name="intereses" value="Fitness">
+        <label for="fitness">Fitness</label>
+
+        <input type="checkbox" id="musica" name="intereses" value="Música">
+        <label for="musica">Música</label>
+
+        <input type="checkbox" id="gaming" name="intereses" value="Gaming">
+        <label for="gaming">Gaming</label>
+
+        <input type="checkbox" id="nutricion" name="intereses" value="Nutrición">
+        <label for="nutricion">Nutrición</label>
+      </fieldset>
+
+      <br>
+
+      <!-- Biografía -->
+      <div>
+        <label for="bio">Biografía corta:</label><br>
+        <textarea
+          id="bio"
+          name="bio"
+          rows="5"
+          cols="40"
+          placeholder="Cuéntanos un poco sobre ti..."
+          maxlength="300"
+        ></textarea>
+      </div>
+
+      <br>
+
+      <!-- Botón -->
+      <button type="submit">Registrarse</button>
+
+    </form>
+  </section>
+
+  <hr>
+
+  <!-- FORMULARIO DE CONTACTO -->
+  <section>
+    <h2>Contacto Soporte Técnico</h2>
+
+    <!-- REEMPLAZAR EL ACTION CON TU LINK DE FORMSPARK -->
+    <form action="https://submit-form.com/e1UTDRG4u" method="POST">
+
+      <!-- Nombre -->
+      <div>
+        <label for="contactoNombre">Nombre:</label>
+        <input
+          type="text"
+          id="contactoNombre"
+          name="contactoNombre"
+          placeholder="Tu nombre"
+          required
+          autocomplete="name"
+        />
+      </div>
+
+      <br>
+
+      <!-- Email -->
+      <div>
+        <label for="contactoEmail">Email:</label>
+        <input
+          type="email"
+          id="contactoEmail"
+          name="contactoEmail"
+          placeholder="ejemplo@gmail.com"
+          required
+          autocomplete="email"
+        />
+      </div>
+
+      <br>
+
+      <!-- Motivo -->
+      <div>
+        <label for="motivo">Motivo de contacto:</label>
+        <select id="motivo" name="motivo" required>
+          <option value="">Selecciona una opción</option>
+          <option value="error">Reportar error</option>
+          <option value="cuenta">Problemas con la cuenta</option>
+          <option value="sugerencia">Sugerencia</option>
+          <option value="otro">Otro</option>
+        </select>
+      </div>
+
+      <br>
+
+      <!-- Mensaje -->
+      <div>
+        <label for="mensaje">Mensaje:</label><br>
+        <textarea
+          id="mensaje"
+          name="mensaje"
+          rows="6"
+          cols="50"
+          placeholder="Describe tu problema o consulta..."
+          required
+          minlength="10"
+        ></textarea>
+      </div>
+
+      <br>
+
+      <!-- Términos -->
+      <div>
+        <input
+          type="checkbox"
+          id="terminos"
+          name="terminos"
+          required
+        />
+        <label for="terminos">
+          Acepto los términos y condiciones
+        </label>
+      </div>
+
+      <br>
+
+      <!-- Botón -->
+      <button type="submit">Enviar mensaje</button>
+
+    </form>
+  </section>
+
+</body>
+</html>
