@@ -192,3 +192,120 @@ hr {
         font-size: 1.6rem;
     }
 }
+
+/* SOPORTE DESPLEGABLE */
+.soporte {
+    max-width: 800px;
+    margin: 0 auto 40px auto;
+}
+
+.soporte summary {
+    background: rgba(20,20,20,0.85);
+    border: 2px solid #ff3c00;
+    border-radius: 12px;
+    padding: 18px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    cursor: pointer;
+    color: #ff3c00;
+    list-style: none;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.soporte summary:hover {
+    box-shadow: 0 0 15px rgba(255,60,0,0.5);
+}
+
+.soporte[open] summary {
+    margin-bottom: 15px;
+}
+
+/* MODAL */
+.modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.8);
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.modal-contenido {
+    width: 90%;
+    max-width: 700px;
+    background: #1c1c1c;
+    border: 2px solid #ff3c00;
+    border-radius: 15px;
+    padding: 30px;
+    color: white;
+    box-shadow: 0 0 25px rgba(255,60,0,0.5);
+}
+
+.modal-contenido h2 {
+    color: #ff3c00;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.modal-contenido p {
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+.cerrar {
+    float: right;
+    font-size: 32px;
+    cursor: pointer;
+    color: #ff3c00;
+}
+
+a,
+a:visited {
+    color: #ff3c00;
+    text-decoration: underline;
+    font-weight: bold;
+}
+
+a:hover {
+    color: #ff6a00;
+}
+
+/* FOTO DE PERFIL */
+#preview {
+    display: block;
+    width: 150px;
+    height: 150px;
+    margin: 15px auto 0 auto;
+
+    object-fit: cover;
+
+    border-radius: 50%;
+    border: 3px solid #ff3c00;
+
+    box-shadow: 0 0 15px rgba(255, 60, 0, 0.5);
+}
+
+/* BOTÓN PERSONALIZADO PARA FOTO */
+.boton-archivo {
+    display: block;
+    width: 100%;
+    padding: 14px;
+
+    background: linear-gradient(to right, #ff3c00, #ff6a00);
+
+    border-radius: 12px;
+    text-align: center;
+
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.boton-archivo:hover {
+    transform: scale(1.03);
+    box-shadow: 0 0 20px rgba(255, 60, 0, 0.6);
+}

@@ -114,6 +114,29 @@
         />
       </div>
 
+        <!-- Foto de perfil -->
+    <div>
+        <label>Foto de perfil:</label>
+
+     <input
+            type="file"
+            id="fotoPerfil"
+            accept="image/*"
+            hidden
+        >
+
+        <label for="fotoPerfil" class="boton-archivo">
+            Seleccionar foto
+        </label>
+
+        <img
+            id="preview"
+            src=""
+            alt="Vista previa"
+            style="display:none;"
+        >
+    </div>
+
       <br>
 
       <!-- País -->
@@ -172,22 +195,22 @@
 
       <br>
 
-      <!-- Intereses -->
-      <fieldset>
-        <legend>Intereses</legend>
+      <!-- Objetivos de entrenamiento -->
+<fieldset>
+  <legend>Objetivo de entrenamiento</legend>
 
-        <input type="checkbox" id="fitness" name="intereses" value="Fitness">
-        <label for="fitness">Fitness</label>
+  <input type="radio" id="perderPeso" name="objetivo" value="Perder peso" required>
+  <label for="perderPeso">Perder peso</label>
 
-        <input type="checkbox" id="musica" name="intereses" value="Música">
-        <label for="musica">Música</label>
+  <input type="radio" id="ganarMusculo" name="objetivo" value="Ganar músculo">
+  <label for="ganarMusculo">Ganar músculo</label>
 
-        <input type="checkbox" id="gaming" name="intereses" value="Gaming">
-        <label for="gaming">Gaming</label>
+  <input type="radio" id="resistencia" name="objetivo" value="Mejorar resistencia">
+  <label for="resistencia">Mejorar resistencia</label>
 
-        <input type="checkbox" id="nutricion" name="intereses" value="Nutrición">
-        <label for="nutricion">Nutrición</label>
-      </fieldset>
+  <input type="radio" id="salud" name="objetivo" value="Mantenerme saludable">
+  <label for="salud">Mantenerme saludable</label>
+</fieldset>
 
       <br>
 
@@ -214,12 +237,11 @@
 
   <hr>
 
-  <!-- FORMULARIO DE CONTACTO -->
-  <section>
-    <h2>Contacto Soporte Técnico</h2>
+<details class="soporte">
+    <summary>Contacto Soporte Técnico</summary>
 
-    <!-- REEMPLAZAR EL ACTION CON TU LINK DE FORMSPARK -->
-    <form action="https://submit-form.com/e1UTDRG4u" method="POST">
+    <section>
+        <form action="https://submit-form.com/e1UTDRG4u" method="POST">
 
       <!-- Nombre -->
       <div>
@@ -284,13 +306,15 @@
       <!-- Términos -->
       <div>
         <input
-          type="checkbox"
-          id="terminos"
-          name="terminos"
-          required
+         type="checkbox"
+         id="terminos"
+         name="terminos"
+        required
         />
+
         <label for="terminos">
-          Acepto los términos y condiciones
+         Acepto los
+        <a href="#" onclick="abrirTerminos()">términos y condiciones</a>
         </label>
       </div>
 
@@ -299,8 +323,59 @@
       <!-- Botón -->
       <button type="submit">Enviar mensaje</button>
 
-    </form>
-  </section>
+        </form>
+    </section>
+</details>
+<div id="modalTerminos" class="modal">
+  <div class="modal-contenido">
+
+    <span class="cerrar" onclick="cerrarTerminos()">&times;</span>
+
+    <h2>Términos y Condiciones</h2>
+
+    <p>
+      Bienvenido a PulseFit. Al utilizar esta plataforma aceptas cumplir
+      con las normas de uso, respetar a otros usuarios y proporcionar
+      información veraz durante el registro.
+    </p>
+
+    <p>
+      PulseFit podrá almacenar información relacionada con tu cuenta para
+      mejorar la experiencia dentro de la aplicación. No compartiremos tus
+      datos con terceros sin consentimiento, salvo cuando la ley lo requiera.
+    </p>
+
+    <p>
+      El uso indebido de la plataforma, intentos de fraude o actividades
+      que afecten el funcionamiento del servicio podrán resultar en la
+      suspensión de la cuenta.
+    </p>
+
+    <p>
+      Estos términos pueden modificarse en cualquier momento para reflejar
+      mejoras o cambios en el servicio.
+    </p>
+
+  </div>
+</div>
+
+<script>
+const fotoPerfil = document.getElementById("fotoPerfil");
+const preview = document.getElementById("preview");
+const botonArchivo = document.querySelector(".boton-archivo");
+
+fotoPerfil.addEventListener("change", function() {
+
+    const archivo = this.files[0];
+
+    if (archivo) {
+        preview.src = URL.createObjectURL(archivo);
+        preview.style.display = "block";
+
+        botonArchivo.textContent = "✅ " + archivo.name;
+    }
+});
+</script>
 
 </body>
 </html>
